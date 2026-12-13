@@ -123,3 +123,4 @@ Yes, once your plugins are downloaded. The Library update step needs a connectio
 VCV Rack is developed by VCV. Eurorack is a format name used generically. Module names, the VCV Library, and the VST plugin are properties of their respective authors. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:bf339a9e75 -->
+
